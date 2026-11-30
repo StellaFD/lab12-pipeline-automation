@@ -41,7 +41,7 @@ run-dag:       ## run the DAG once from the terminal (no UI needed)
 	airflow dags test retail_pipeline
 
 docs:          ## dbt documentation + lineage graph (port 8081)
-	$(DBT) docs generate --profiles-dir . && $(DBT) docs serve --profiles-dir . --port 8081 --host 0.0.0.0
+	$(DBT) docs generate --profiles-dir . && dbt docs serve --profiles-dir . --port 8081 --host 0.0.0.0
 
 # ---- Part D: scenarios ---------------------------------------------------
 new-day:       ## a new sales file arrives (July 2024)
