@@ -11,6 +11,12 @@ models:
     columns:
       - name: product_id
         tests: [unique, not_null]
+      - name: category
+        description: "Product categories allowed by the source catalog"
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['Electronics', 'Furniture', 'Accessories']
 
   - name: dim_date
     columns:
@@ -36,3 +42,12 @@ models:
           - not_null
           - relationships:            # no orphan products
               arguments: {to: ref('dim_product'), field: product_id}
+
+  - name: mart_sales_region_month
+    description: "Revenue, units and order count by customer region and month"
+  - name: mart_top5_products_per_category
+    description: "Up to five products per category ranked by revenue"
+  - name: mart_revenue_growth
+    description: "Revenue growth against the preceding observed month; null for the first month or a zero denominator"
+  - name: mart_top_customers
+    description: "Customers with sales ranked by total spending, with customer_id breaking ties"

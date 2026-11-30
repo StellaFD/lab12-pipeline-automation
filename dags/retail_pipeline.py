@@ -3,7 +3,7 @@ Lab 12 - Data Pipeline Automation
 =================================
 The Practice 10 script, split into tasks and run by Airflow on a schedule.
 
-    check_source_files >> extract_load >> dbt_run >> dbt_test >> report
+    check_source_files >> extract_load >> dbt_run >> dbt_test >> report >> export_report
 
   E + L : scripts/extract_load.py   (CSV  -> DuckDB raw.*)
   T     : dbt run                   (raw  -> staging.* -> dw.* star schema)
@@ -96,8 +96,36 @@ def retail_pipeline():
         finally:
             con.close()
 
+    @task
+    def export_report() -> dict[str, str | int]:
+        """Publish a complete CSV only after the warehouse quality checks pass."""
+        from uuid import uuid4
+
+        import duckdb
+
+        export_dir = LAB_HOME / "data" / "export"
+        export_dir.mkdir(parents=True, exist_ok=True)
+        target = export_dir / "monthly_revenue.csv"
+        temporary = export_dir / f".monthly_revenue_{uuid4().hex}.csv"
+        try:
+            with duckdb.connect(str(DB_PATH), read_only=True) as con:
+                rows = con.execute(
+                    "SELECT count(*) FROM dw.mart_monthly_revenue"
+                ).fetchone()[0]
+                con.execute("""
+                    COPY (
+                        SELECT * FROM dw.mart_monthly_revenue
+                        ORDER BY ym, category, product_name
+                    ) TO ? (FORMAT CSV, HEADER TRUE)
+                """, [str(temporary)])
+            temporary.replace(target)
+        finally:
+            temporary.unlink(missing_ok=True)
+        print(f"Exported {rows} rows to {target}")
+        return {"path": str(target.relative_to(LAB_HOME)), "rows": rows}
+
     loaded = extract_load(check_source_files())
-    loaded >> dbt_run >> dbt_test >> report()
+    loaded >> dbt_run >> dbt_test >> report() >> export_report()
 
 
 retail_pipeline()
