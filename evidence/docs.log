@@ -1,0 +1,16 @@
+cd dbt && dbt docs generate --profiles-dir . && dbt docs serve --profiles-dir . --port 8081 --host 0.0.0.0
+[0m04:07:16  Running with dbt=1.12.7
+[0m04:07:17  Registered adapter: duckdb=1.11.1
+[0m04:07:17  Found 12 models, 19 data tests, 3 sources, 513 macros
+[0m04:07:17  
+[0m04:07:17  Concurrency: 1 threads (target='dev')
+[0m04:07:17  
+[0m04:07:18  Building catalog
+[0m04:07:19  Catalog written to /workspaces/lab12-pipeline-automation/dbt/target/catalog.json
+[0m04:07:22  Running with dbt=1.12.7
+Serving docs at 8081
+To access from your browser, navigate to: http://localhost:8081
+
+
+
+Press Ctrl+C to exit.
