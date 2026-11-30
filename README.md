@@ -1,5 +1,42 @@
 # Lab 12 — Data Pipeline Automation
 
+## Completed lab results
+
+The completed assignment is on branch `lab12-completed`.
+
+- [Quick report and lesson learned](report/Laporan_Lab12_Stella_542739.pdf)
+- [Execution logs and SQL snapshots](evidence/)
+- [Airflow and dbt screenshots](evidence/screenshots/)
+- [Generated monthly revenue CSV](data/export/monthly_revenue.csv)
+
+Baseline: 244 raw sales, 242 staged sales and 241 fact rows; 17 tests passed,
+with one expected date warning. Adding July produced 286 fact rows. The bad-data
+scenario failed the customer relationship test and blocked `report`; after
+`make fix`, the DAG succeeded again. The final project builds 12 models and runs
+19 tests (18 passed, one expected warning). All six final Airflow tasks succeed,
+including the new CSV export with 62 rows. DAG runs were executed with
+`make run-dag` and inspected in the Airflow UI; the daily schedule remains paused.
+
+To reproduce the final July dataset from a clean checkout after Part A:
+
+```bash
+make new-day
+make el
+make transform test
+make run-dag
+```
+
+The four additional marts use the analytic queries from Practice 10. The added
+category test accepts `Electronics`, `Furniture` and `Accessories`. `export_report`
+replaces the CSV only after writing it completely and runs after quality checks.
+The `make docs` recipe also fixes an extra `cd dbt` that prevented its server
+from starting. `scripts/lab_evidence.py` records commands, exit codes, warehouse
+queries and task states for the `manual`, `dag`, `scenarios` and `final` phases.
+Run baseline phases before introducing July; `scenarios` restores bad test data
+with `make fix` in a `finally` block.
+
+---
+
 In **Practice 10** you wrote one Python script that did everything:
 read the CSVs, clean them with pandas, build a star schema in DuckDB,
 run quality checks and print a report. It worked, but **you** had to run it,

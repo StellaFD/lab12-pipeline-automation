@@ -1,0 +1,571 @@
+{
+  "tables": [
+    {
+      "table_schema": "dw",
+      "table_name": "dim_customer"
+    },
+    {
+      "table_schema": "dw",
+      "table_name": "dim_date"
+    },
+    {
+      "table_schema": "dw",
+      "table_name": "dim_product"
+    },
+    {
+      "table_schema": "dw",
+      "table_name": "fact_sales"
+    },
+    {
+      "table_schema": "dw",
+      "table_name": "mart_monthly_revenue"
+    },
+    {
+      "table_schema": "raw",
+      "table_name": "customers"
+    },
+    {
+      "table_schema": "raw",
+      "table_name": "products"
+    },
+    {
+      "table_schema": "raw",
+      "table_name": "sales"
+    },
+    {
+      "table_schema": "staging",
+      "table_name": "stg_customers"
+    },
+    {
+      "table_schema": "staging",
+      "table_name": "stg_products"
+    },
+    {
+      "table_schema": "staging",
+      "table_name": "stg_sales"
+    }
+  ],
+  "counts": {
+    "dw.dim_customer": 20,
+    "dw.dim_date": 156,
+    "dw.dim_product": 10,
+    "dw.fact_sales": 288,
+    "dw.mart_monthly_revenue": 64,
+    "raw.customers": 20,
+    "raw.products": 10,
+    "raw.sales": 291,
+    "staging.stg_customers": 20,
+    "staging.stg_products": 10,
+    "staging.stg_sales": 289
+  },
+  "monthly_revenue": [
+    {
+      "ym": "2024-01",
+      "revenue": "78750000.00"
+    },
+    {
+      "ym": "2024-02",
+      "revenue": "181150000.00"
+    },
+    {
+      "ym": "2024-03",
+      "revenue": "131650000.00"
+    },
+    {
+      "ym": "2024-04",
+      "revenue": "83950000.00"
+    },
+    {
+      "ym": "2024-05",
+      "revenue": "109550000.00"
+    },
+    {
+      "ym": "2024-06",
+      "revenue": "130550000.00"
+    },
+    {
+      "ym": "2024-07",
+      "revenue": "81300000.00"
+    },
+    {
+      "ym": "2024-08",
+      "revenue": "8000000.00"
+    }
+  ],
+  "negative_quantity": [
+    {
+      "order_id": "1241",
+      "quantity": "-1",
+      "order_date": "2024-03-15"
+    }
+  ],
+  "duplicate_order_ids": [
+    {
+      "order_id": "1011",
+      "copies": 2
+    }
+  ],
+  "invalid_staged_dates": [
+    {
+      "order_id": 1242,
+      "order_date": null,
+      "quantity": 1
+    }
+  ],
+  "orphan_customers_in_fact": [
+    {
+      "order_id": 1289,
+      "customer_id": 999
+    }
+  ],
+  "mart_monthly_revenue": [
+    {
+      "ym": "2024-01",
+      "category": "Electronics",
+      "product_name": "Phone",
+      "units_sold": 11,
+      "revenue": "38500000.00"
+    },
+    {
+      "ym": "2024-01",
+      "category": "Electronics",
+      "product_name": "Laptop",
+      "units_sold": 2,
+      "revenue": "15000000.00"
+    },
+    {
+      "ym": "2024-01",
+      "category": "Furniture",
+      "product_name": "Chair",
+      "units_sold": 10,
+      "revenue": "14000000.00"
+    },
+    {
+      "ym": "2024-01",
+      "category": "Electronics",
+      "product_name": "Monitor",
+      "units_sold": 2,
+      "revenue": "4200000.00"
+    },
+    {
+      "ym": "2024-01",
+      "category": "Accessories",
+      "product_name": "Backpack",
+      "units_sold": 7,
+      "revenue": "2450000.00"
+    },
+    {
+      "ym": "2024-01",
+      "category": "Electronics",
+      "product_name": "Headphones",
+      "units_sold": 9,
+      "revenue": "2250000.00"
+    },
+    {
+      "ym": "2024-01",
+      "category": "Accessories",
+      "product_name": "Keyboard",
+      "units_sold": 4,
+      "revenue": "1600000.00"
+    },
+    {
+      "ym": "2024-01",
+      "category": "Accessories",
+      "product_name": "Mouse",
+      "units_sold": 5,
+      "revenue": "750000.00"
+    },
+    {
+      "ym": "2024-02",
+      "category": "Electronics",
+      "product_name": "Phone",
+      "units_sold": 35,
+      "revenue": "122500000.00"
+    },
+    {
+      "ym": "2024-02",
+      "category": "Electronics",
+      "product_name": "Laptop",
+      "units_sold": 5,
+      "revenue": "37500000.00"
+    },
+    {
+      "ym": "2024-02",
+      "category": "Furniture",
+      "product_name": "Chair",
+      "units_sold": 4,
+      "revenue": "5600000.00"
+    },
+    {
+      "ym": "2024-02",
+      "category": "Accessories",
+      "product_name": "Keyboard",
+      "units_sold": 11,
+      "revenue": "4400000.00"
+    },
+    {
+      "ym": "2024-02",
+      "category": "Accessories",
+      "product_name": "Mouse",
+      "units_sold": 18,
+      "revenue": "2700000.00"
+    },
+    {
+      "ym": "2024-02",
+      "category": "Accessories",
+      "product_name": "Backpack",
+      "units_sold": 7,
+      "revenue": "2450000.00"
+    },
+    {
+      "ym": "2024-02",
+      "category": "Furniture",
+      "product_name": "Table",
+      "units_sold": 2,
+      "revenue": "2400000.00"
+    },
+    {
+      "ym": "2024-02",
+      "category": "Electronics",
+      "product_name": "Monitor",
+      "units_sold": 1,
+      "revenue": "2100000.00"
+    },
+    {
+      "ym": "2024-02",
+      "category": "Electronics",
+      "product_name": "Headphones",
+      "units_sold": 6,
+      "revenue": "1500000.00"
+    },
+    {
+      "ym": "2024-03",
+      "category": "Electronics",
+      "product_name": "Phone",
+      "units_sold": 13,
+      "revenue": "45500000.00"
+    },
+    {
+      "ym": "2024-03",
+      "category": "Electronics",
+      "product_name": "Laptop",
+      "units_sold": 6,
+      "revenue": "45000000.00"
+    },
+    {
+      "ym": "2024-03",
+      "category": "Furniture",
+      "product_name": "Chair",
+      "units_sold": 10,
+      "revenue": "14000000.00"
+    },
+    {
+      "ym": "2024-03",
+      "category": "Electronics",
+      "product_name": "Monitor",
+      "units_sold": 4,
+      "revenue": "8400000.00"
+    },
+    {
+      "ym": "2024-03",
+      "category": "Furniture",
+      "product_name": "Table",
+      "units_sold": 5,
+      "revenue": "6000000.00"
+    },
+    {
+      "ym": "2024-03",
+      "category": "Electronics",
+      "product_name": "Headphones",
+      "units_sold": 16,
+      "revenue": "4000000.00"
+    },
+    {
+      "ym": "2024-03",
+      "category": "Accessories",
+      "product_name": "Backpack",
+      "units_sold": 10,
+      "revenue": "3500000.00"
+    },
+    {
+      "ym": "2024-03",
+      "category": "Accessories",
+      "product_name": "Mouse",
+      "units_sold": 15,
+      "revenue": "2250000.00"
+    },
+    {
+      "ym": "2024-03",
+      "category": "Furniture",
+      "product_name": "Bookshelf",
+      "units_sold": 2,
+      "revenue": "1800000.00"
+    },
+    {
+      "ym": "2024-03",
+      "category": "Accessories",
+      "product_name": "Keyboard",
+      "units_sold": 3,
+      "revenue": "1200000.00"
+    },
+    {
+      "ym": "2024-04",
+      "category": "Electronics",
+      "product_name": "Phone",
+      "units_sold": 12,
+      "revenue": "42000000.00"
+    },
+    {
+      "ym": "2024-04",
+      "category": "Furniture",
+      "product_name": "Chair",
+      "units_sold": 15,
+      "revenue": "21000000.00"
+    },
+    {
+      "ym": "2024-04",
+      "category": "Furniture",
+      "product_name": "Table",
+      "units_sold": 9,
+      "revenue": "10800000.00"
+    },
+    {
+      "ym": "2024-04",
+      "category": "Accessories",
+      "product_name": "Keyboard",
+      "units_sold": 10,
+      "revenue": "4000000.00"
+    },
+    {
+      "ym": "2024-04",
+      "category": "Electronics",
+      "product_name": "Headphones",
+      "units_sold": 12,
+      "revenue": "3000000.00"
+    },
+    {
+      "ym": "2024-04",
+      "category": "Accessories",
+      "product_name": "Backpack",
+      "units_sold": 6,
+      "revenue": "2100000.00"
+    },
+    {
+      "ym": "2024-04",
+      "category": "Accessories",
+      "product_name": "Mouse",
+      "units_sold": 7,
+      "revenue": "1050000.00"
+    },
+    {
+      "ym": "2024-05",
+      "category": "Electronics",
+      "product_name": "Phone",
+      "units_sold": 17,
+      "revenue": "59500000.00"
+    },
+    {
+      "ym": "2024-05",
+      "category": "Electronics",
+      "product_name": "Laptop",
+      "units_sold": 2,
+      "revenue": "15000000.00"
+    },
+    {
+      "ym": "2024-05",
+      "category": "Furniture",
+      "product_name": "Chair",
+      "units_sold": 9,
+      "revenue": "12600000.00"
+    },
+    {
+      "ym": "2024-05",
+      "category": "Electronics",
+      "product_name": "Monitor",
+      "units_sold": 3,
+      "revenue": "6300000.00"
+    },
+    {
+      "ym": "2024-05",
+      "category": "Furniture",
+      "product_name": "Table",
+      "units_sold": 5,
+      "revenue": "6000000.00"
+    },
+    {
+      "ym": "2024-05",
+      "category": "Electronics",
+      "product_name": "Headphones",
+      "units_sold": 13,
+      "revenue": "3250000.00"
+    },
+    {
+      "ym": "2024-05",
+      "category": "Accessories",
+      "product_name": "Keyboard",
+      "units_sold": 8,
+      "revenue": "3200000.00"
+    },
+    {
+      "ym": "2024-05",
+      "category": "Accessories",
+      "product_name": "Backpack",
+      "units_sold": 8,
+      "revenue": "2800000.00"
+    },
+    {
+      "ym": "2024-05",
+      "category": "Furniture",
+      "product_name": "Bookshelf",
+      "units_sold": 1,
+      "revenue": "900000.00"
+    },
+    {
+      "ym": "2024-06",
+      "category": "Electronics",
+      "product_name": "Laptop",
+      "units_sold": 7,
+      "revenue": "52500000.00"
+    },
+    {
+      "ym": "2024-06",
+      "category": "Electronics",
+      "product_name": "Phone",
+      "units_sold": 11,
+      "revenue": "38500000.00"
+    },
+    {
+      "ym": "2024-06",
+      "category": "Electronics",
+      "product_name": "Monitor",
+      "units_sold": 6,
+      "revenue": "12600000.00"
+    },
+    {
+      "ym": "2024-06",
+      "category": "Furniture",
+      "product_name": "Chair",
+      "units_sold": 9,
+      "revenue": "12600000.00"
+    },
+    {
+      "ym": "2024-06",
+      "category": "Accessories",
+      "product_name": "Keyboard",
+      "units_sold": 9,
+      "revenue": "3600000.00"
+    },
+    {
+      "ym": "2024-06",
+      "category": "Accessories",
+      "product_name": "Backpack",
+      "units_sold": 8,
+      "revenue": "2800000.00"
+    },
+    {
+      "ym": "2024-06",
+      "category": "Furniture",
+      "product_name": "Bookshelf",
+      "units_sold": 3,
+      "revenue": "2700000.00"
+    },
+    {
+      "ym": "2024-06",
+      "category": "Electronics",
+      "product_name": "Headphones",
+      "units_sold": 9,
+      "revenue": "2250000.00"
+    },
+    {
+      "ym": "2024-06",
+      "category": "Accessories",
+      "product_name": "Mouse",
+      "units_sold": 12,
+      "revenue": "1800000.00"
+    },
+    {
+      "ym": "2024-06",
+      "category": "Furniture",
+      "product_name": "Table",
+      "units_sold": 1,
+      "revenue": "1200000.00"
+    },
+    {
+      "ym": "2024-07",
+      "category": "Electronics",
+      "product_name": "Laptop",
+      "units_sold": 3,
+      "revenue": "22500000.00"
+    },
+    {
+      "ym": "2024-07",
+      "category": "Electronics",
+      "product_name": "Phone",
+      "units_sold": 5,
+      "revenue": "17500000.00"
+    },
+    {
+      "ym": "2024-07",
+      "category": "Furniture",
+      "product_name": "Chair",
+      "units_sold": 10,
+      "revenue": "14000000.00"
+    },
+    {
+      "ym": "2024-07",
+      "category": "Electronics",
+      "product_name": "Monitor",
+      "units_sold": 4,
+      "revenue": "8400000.00"
+    },
+    {
+      "ym": "2024-07",
+      "category": "Electronics",
+      "product_name": "Headphones",
+      "units_sold": 23,
+      "revenue": "5750000.00"
+    },
+    {
+      "ym": "2024-07",
+      "category": "Accessories",
+      "product_name": "Backpack",
+      "units_sold": 14,
+      "revenue": "4900000.00"
+    },
+    {
+      "ym": "2024-07",
+      "category": "Accessories",
+      "product_name": "Keyboard",
+      "units_sold": 9,
+      "revenue": "3600000.00"
+    },
+    {
+      "ym": "2024-07",
+      "category": "Furniture",
+      "product_name": "Table",
+      "units_sold": 2,
+      "revenue": "2400000.00"
+    },
+    {
+      "ym": "2024-07",
+      "category": "Accessories",
+      "product_name": "Mouse",
+      "units_sold": 15,
+      "revenue": "2250000.00"
+    },
+    {
+      "ym": "2024-08",
+      "category": "Electronics",
+      "product_name": "Laptop",
+      "units_sold": 1,
+      "revenue": "7500000.00"
+    },
+    {
+      "ym": "2024-08",
+      "category": "Electronics",
+      "product_name": "Headphones",
+      "units_sold": 2,
+      "revenue": "500000.00"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "label": "a_help",
+    "command": [
+      "make",
+      "help"
+    ],
+    "started_utc": "2026-11-30T03:57:51.737214+00:00",
+    "exit_code": 0,
+    "expected_exit_code": 0
+  },
+  {
+    "label": "b_el",
+    "command": [
+      "make",
+      "el"
+    ],
+    "started_utc": "2026-11-30T03:57:51.744899+00:00",
+    "exit_code": 0,
+    "expected_exit_code": 0
+  },
+  {
+    "label": "b_raw_tables",
+    "command": [
+      "make",
+      "tables"
+    ],
+    "started_utc": "2026-11-30T03:57:52.243107+00:00",
+    "exit_code": 0,
+    "expected_exit_code": 0
+  },
+  {
+    "label": "b_transform",
+    "command": [
+      "make",
+      "transform"
+    ],
+    "started_utc": "2026-11-30T03:57:52.564066+00:00",
+    "exit_code": 0,
+    "expected_exit_code": 0
+  },
+  {
+    "label": "b_all_tables",
+    "command": [
+      "make",
+      "tables"
+    ],
+    "started_utc": "2026-11-30T03:58:00.634555+00:00",
+    "exit_code": 0,
+    "expected_exit_code": 0
+  },
+  {
+    "label": "b_test",
+    "command": [
+      "make",
+      "test"
+    ],
+    "started_utc": "2026-11-30T03:58:00.841041+00:00",
+    "exit_code": 0,
+    "expected_exit_code": 0
+  }
+]

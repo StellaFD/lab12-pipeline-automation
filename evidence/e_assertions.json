@@ -1,0 +1,7 @@
+{
+  "export_rows": 62,
+  "mart_rows": 62,
+  "revenue_totals_match": true,
+  "top5_max_per_category": 5,
+  "first_month_growth_is_null": true
+}

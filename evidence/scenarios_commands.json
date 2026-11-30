@@ -1,0 +1,62 @@
+[
+  {
+    "label": "d_new_day",
+    "command": [
+      "make",
+      "new-day"
+    ],
+    "started_utc": "2026-11-30T03:59:09.769945+00:00",
+    "exit_code": 0,
+    "expected_exit_code": 0
+  },
+  {
+    "label": "d_july_dag",
+    "command": [
+      "make",
+      "run-dag"
+    ],
+    "started_utc": "2026-11-30T03:59:09.802073+00:00",
+    "exit_code": 0,
+    "expected_exit_code": 0
+  },
+  {
+    "label": "d_break",
+    "command": [
+      "make",
+      "break"
+    ],
+    "started_utc": "2026-11-30T03:59:36.104997+00:00",
+    "exit_code": 0,
+    "expected_exit_code": 0
+  },
+  {
+    "label": "d_bad_dag",
+    "command": [
+      "make",
+      "run-dag"
+    ],
+    "started_utc": "2026-11-30T03:59:36.112917+00:00",
+    "exit_code": 2,
+    "expected_exit_code": 1
+  },
+  {
+    "label": "d_fix",
+    "command": [
+      "make",
+      "fix"
+    ],
+    "started_utc": "2026-11-30T04:00:01.014435+00:00",
+    "exit_code": 0,
+    "expected_exit_code": 0
+  },
+  {
+    "label": "d_recovered_dag",
+    "command": [
+      "make",
+      "run-dag"
+    ],
+    "started_utc": "2026-11-30T04:00:01.024185+00:00",
+    "exit_code": 0,
+    "expected_exit_code": 0
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "label": "e_transform_test",
+    "command": [
+      "make",
+      "transform",
+      "test"
+    ],
+    "started_utc": "2026-11-30T04:02:05.084779+00:00",
+    "exit_code": 0,
+    "expected_exit_code": 0
+  },
+  {
+    "label": "e_dag",
+    "command": [
+      "make",
+      "run-dag"
+    ],
+    "started_utc": "2026-11-30T04:02:19.298595+00:00",
+    "exit_code": 0,
+    "expected_exit_code": 0
+  }
+]

@@ -1,0 +1,10 @@
+UTC 2026-11-30T03:59:36.104997+00:00
+$ make break
+cp data/bad/sales_2024_08_orphan.csv data/raw/ && ls data/raw
+customers.csv
+products.csv
+sales_2024_07.csv
+sales_2024_08_orphan.csv
+sales_2024_h1.csv
+
+EXIT_CODE=0

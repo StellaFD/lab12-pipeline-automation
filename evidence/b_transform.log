@@ -1,0 +1,33 @@
+UTC 2026-11-30T03:57:52.564066+00:00
+$ make transform
+cd dbt && dbt run --profiles-dir .
+[0m03:57:56  Running with dbt=1.12.7
+[0m03:57:57  Registered adapter: duckdb=1.11.1
+[0m03:57:57  Found 8 models, 18 data tests, 3 sources, 513 macros
+[0m03:57:57  
+[0m03:57:57  Concurrency: 1 threads (target='dev')
+[0m03:57:57  
+[0m03:57:58  1 of 8 START sql view model staging.stg_customers .............................. [RUN]
+[0m03:57:58  1 of 8 OK created sql view model staging.stg_customers ......................... [[32mOK[0m in 0.13s]
+[0m03:57:58  2 of 8 START sql view model staging.stg_products ............................... [RUN]
+[0m03:57:58  2 of 8 OK created sql view model staging.stg_products .......................... [[32mOK[0m in 0.03s]
+[0m03:57:58  3 of 8 START sql view model staging.stg_sales .................................. [RUN]
+[0m03:57:58  3 of 8 OK created sql view model staging.stg_sales ............................. [[32mOK[0m in 0.04s]
+[0m03:57:58  4 of 8 START sql table model dw.dim_customer ................................... [RUN]
+[0m03:57:58  4 of 8 OK created sql table model dw.dim_customer .............................. [[32mOK[0m in 0.11s]
+[0m03:57:58  5 of 8 START sql table model dw.dim_product .................................... [RUN]
+[0m03:57:58  5 of 8 OK created sql table model dw.dim_product ............................... [[32mOK[0m in 0.04s]
+[0m03:57:58  6 of 8 START sql table model dw.dim_date ....................................... [RUN]
+[0m03:57:58  6 of 8 OK created sql table model dw.dim_date .................................. [[32mOK[0m in 0.05s]
+[0m03:57:58  7 of 8 START sql table model dw.fact_sales ..................................... [RUN]
+[0m03:57:58  7 of 8 OK created sql table model dw.fact_sales ................................ [[32mOK[0m in 0.04s]
+[0m03:57:58  8 of 8 START sql table model dw.mart_monthly_revenue ........................... [RUN]
+[0m03:57:58  8 of 8 OK created sql table model dw.mart_monthly_revenue ...................... [[32mOK[0m in 0.12s]
+[0m03:57:58  
+[0m03:57:58  Finished running 5 table models, 3 view models in 0 hours 0 minutes and 0.83 seconds (0.83s).
+[0m03:57:58  
+[0m03:57:58  [32mCompleted successfully[0m
+[0m03:57:58  
+[0m03:57:58  Done. PASS=8 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=8
+
+EXIT_CODE=0
