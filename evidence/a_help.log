@@ -1,0 +1,18 @@
+UTC 2026-11-30T03:57:51.737214+00:00
+$ make help
+  make help       show this list
+  make el         Extract + Load: CSV -> DuckDB raw.*
+  make transform  Transform: dbt run (raw -> staging -> dw)
+  make test       Quality checks: dbt test
+  make pipeline   the whole pipeline, by hand
+  make tables     list the tables in the warehouse
+  make sql        run your own query:  make sql Q="SELECT * FROM dw.fact_sales LIMIT 5"
+  make airflow    start Airflow (UI on port 8080). Stop with Ctrl+C
+  make run-dag    run the DAG once from the terminal (no UI needed)
+  make docs       dbt documentation + lineage graph (port 8081)
+  make new-day    a new sales file arrives (July 2024)
+  make break      a bad file arrives (unknown customer_id 999)
+  make fix        remove the bad file
+  make reset      back to the starting point
+
+EXIT_CODE=0

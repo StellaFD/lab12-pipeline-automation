@@ -1,0 +1,12 @@
+[
+  {
+    "label": "c_dag",
+    "command": [
+      "make",
+      "run-dag"
+    ],
+    "started_utc": "2026-11-30T03:58:30.287205+00:00",
+    "exit_code": 0,
+    "expected_exit_code": 0
+  }
+]

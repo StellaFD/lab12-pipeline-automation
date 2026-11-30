@@ -1,0 +1,192 @@
+UTC 2026-11-30T03:59:36.112917+00:00
+$ make run-dag
+airflow dags test retail_pipeline
+2026-11-30T03:59:39.102494Z [warning  ] Could not import graphviz. Rendering graph to the graphical format will not be possible. 
+You might need to install the graphviz package and necessary system packages.
+Run `pip install graphviz` to attempt to install it. [py.warnings] category=UserWarning filename=/home/vscode/.venvs/airflow/lib/python3.12/site-packages/airflow/cli/commands/dag_command.py lineno=57
+2026-11-30T03:59:39.617412Z [info     ] DAG bundles loaded: dags-folder [airflow.dag_processing.bundles.manager.DagBundlesManager] loc=manager.py:344
+2026-11-30T03:59:39.623912Z [info     ] Filling up the DagBag from /workspaces/lab12-pipeline-automation/dags [airflow.dag_processing.dagbag.BundleDagBag] loc=dagbag.py:583
+2026-11-30T03:59:39.682645Z [info     ] Bulk-writing dags to db        [airflow.serialization.definitions.dag] count=1 loc=dag.py:247
+2026-11-30T03:59:39.716201Z [info     ] get next_dagrun_info_v2        [airflow.serialization.definitions.dag] last_automated_run_info=None loc=dag.py:491 next_info=DagRunInfo(run_after=DateTime(2026, 11, 29, 17, 0, 0, tzinfo=Timezone('UTC')), data_interval=DataInterval(start=DateTime(2026, 11, 29, 17, 0, 0, tzinfo=Timezone('UTC')), end=DateTime(2026, 11, 29, 17, 0, 0, tzinfo=Timezone('UTC'))), partition_date=None, partition_key=None)
+2026-11-30T03:59:39.716505Z [info     ] setting next dagrun info       [airflow.models.dag] loc=dag.py:887 next_dagrun='2026-11-29 17:00:00+00:00' next_dagrun_create_after='2026-11-29 17:00:00+00:00' next_dagrun_data_interval_end='2026-11-29 17:00:00+00:00' next_dagrun_data_interval_start='2026-11-29 17:00:00+00:00' next_dagrun_partition_date=None next_dagrun_partition_key=None
+2026-11-30T03:59:40.373979Z [info     ] DAG bundles loaded: dags-folder [airflow.dag_processing.bundles.manager.DagBundlesManager] loc=manager.py:344
+2026-11-30T03:59:40.377373Z [info     ] Filling up the DagBag from /workspaces/lab12-pipeline-automation/dags [airflow.dag_processing.dagbag.BundleDagBag] loc=dagbag.py:583
+2026-11-30T03:59:40.391490Z [info     ] Bulk-writing dags to db        [airflow.serialization.definitions.dag] count=1 loc=dag.py:247
+2026-11-30T03:59:40.401872Z [info     ] get next_dagrun_info_v2        [airflow.serialization.definitions.dag] last_automated_run_info=None loc=dag.py:491 next_info=DagRunInfo(run_after=DateTime(2026, 11, 29, 17, 0, 0, tzinfo=Timezone('UTC')), data_interval=DataInterval(start=DateTime(2026, 11, 29, 17, 0, 0, tzinfo=Timezone('UTC')), end=DateTime(2026, 11, 29, 17, 0, 0, tzinfo=Timezone('UTC'))), partition_date=None, partition_key=None)
+2026-11-30T03:59:40.402099Z [info     ] setting next dagrun info       [airflow.models.dag] loc=dag.py:887 next_dagrun='2026-11-29 17:00:00+00:00' next_dagrun_create_after='2026-11-29 17:00:00+00:00' next_dagrun_data_interval_end='2026-11-29 17:00:00+00:00' next_dagrun_data_interval_start='2026-11-29 17:00:00+00:00' next_dagrun_partition_date=None next_dagrun_partition_key=None
+2026-11-30T03:59:40.419172Z [info     ] creating dag run               [airflow.serialization.definitions.dag] loc=dag.py:655 logical_date=DateTime(2026, 11, 30, 3, 59, 39, 616890, tzinfo=Timezone('UTC')) partition_key=None run_after=DateTime(2026, 11, 30, 3, 59, 40, 373069, tzinfo=Timezone('UTC')) run_id=manual__2026-11-30T03:59:40.373069+00:00
+2026-11-30T03:59:40.503019Z [info     ] Created dag run.               [airflow.models.dagrun] dagrun=<DagRun retail_pipeline @ 2026-11-30 03:59:39.616890+00:00: manual__2026-11-30T03:59:40.373069+00:00, state:running, queued_at: None. run_type: manual> loc=dagrun.py:3104
+2026-11-30T03:59:40.612481Z [info     ] [DAG TEST] starting task_id=check_source_files map_index=-1 [airflow.sdk.definitions.dag] loc=dag.py:1540
+2026-11-30T03:59:40.613216Z [info     ] [DAG TEST] running task <TaskInstance: retail_pipeline.check_source_files manual__2026-11-30T03:59:40.373069+00:00 [TaskInstanceState.SCHEDULED] ti_id=01a22a9b-c194-7606-b812-030c60db106d> [airflow.sdk.definitions.dag] loc=dag.py:1543
+2026-11-30T03:59:46.741919Z [info     ] Task started                   [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a22a9b-c515-7038-b0fd-9f72b5d83f66 hostname=codespaces-82d41a loc=task_instances.py:270 previous_state=queued ti_id=01a22a9b-c194-7606-b812-030c60db106d
+2026-11-30T03:59:46.746688Z [info     ] Task instance state updated    [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a22a9b-c515-7038-b0fd-9f72b5d83f66 loc=task_instances.py:307 rows_affected=1 ti_id=01a22a9b-c194-7606-b812-030c60db106d
+2026-11-30T03:59:46.784750Z [info     ] Updating RenderedTaskInstanceFields [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a22a9b-da57-7fe4-a5dd-2de24225a8c8 field_count=3 loc=task_instances.py:1375 ti_id=01a22a9b-c194-7606-b812-030c60db106d
+2026-11-30T03:59:46.799387Z [info     ] ::endgroup::                   [task] loc=task_runner.py:2400
+Found in /workspaces/lab12-pipeline-automation/data/raw: ['customers.csv', 'products.csv', 'sales_2024_07.csv', 'sales_2024_08_orphan.csv', 'sales_2024_h1.csv']
+2026-11-30T03:59:46.800982Z [info     ] Done. Returned value was: ['customers.csv', 'products.csv', 'sales_2024_07.csv', 'sales_2024_08_orphan.csv', 'sales_2024_h1.csv'] [airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator] loc=python.py:233
+2026-11-30T03:59:46.801151Z [info     ] ::group::Post Execute          [task] loc=task_runner.py:1674
+2026-11-30T03:59:46.801354Z [info     ] Pushing xcom                   [task] loc=task_runner.py:2448 ti=RuntimeTaskInstance(id=UUID('01a22a9b-c194-7606-b812-030c60db106d'), task_id='check_source_files', dag_id='retail_pipeline', run_id='manual__2026-11-30T03:59:40.373069+00:00', try_number=1, dag_version_id=UUID('01a22a95-5cec-7dda-86ad-49798fb8a79a'), map_index=-1, region_id=UUID('00000000-0000-0000-0000-000000000000'), region_index=-1, hostname='codespaces-82d41a', context_carrier=None, queue='default', task=<Task(_PythonDecoratedOperator): check_source_files>, max_tries=1, start_date=datetime.datetime(2026, 11, 30, 3, 59, 41, 332118, tzinfo=datetime.timezone.utc), end_date=None, state=<TaskInstanceState.RUNNING: 'running'>, is_mapped=False, rendered_map_index=None, sentry_integration='')
+2026-11-30T03:59:46.844270Z [info     ] Task instance state updated    [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a22a9b-da87-7d4d-a5a1-84d592ef37be loc=task_instances.py:722 new_state=success rows_affected=1 ti_id=01a22a9b-c194-7606-b812-030c60db106d
+2026-11-30T03:59:46.849867Z [info     ] ::endgroup::                   [task] loc=task_runner.py:2547
+2026-11-30T03:59:46.855928Z [info     ] [DAG TEST] end task task_id=check_source_files map_index=-1 [airflow.sdk.definitions.dag] loc=dag.py:1613
+2026-11-30T03:59:46.864055Z [info     ] [DAG TEST] starting task_id=extract_load map_index=-1 [airflow.sdk.definitions.dag] loc=dag.py:1540
+2026-11-30T03:59:46.864266Z [info     ] [DAG TEST] running task <TaskInstance: retail_pipeline.extract_load manual__2026-11-30T03:59:40.373069+00:00 [TaskInstanceState.SCHEDULED] ti_id=01a22a9b-c195-7e42-9998-adb9b2a74c4e> [airflow.sdk.definitions.dag] loc=dag.py:1543
+2026-11-30T03:59:46.876792Z [info     ] Task started                   [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a22a9b-dab3-7fda-bfc1-e3fa7fae356f hostname=codespaces-82d41a loc=task_instances.py:270 previous_state=queued ti_id=01a22a9b-c195-7e42-9998-adb9b2a74c4e
+2026-11-30T03:59:46.878216Z [info     ] Task instance state updated    [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a22a9b-dab3-7fda-bfc1-e3fa7fae356f loc=task_instances.py:307 rows_affected=1 ti_id=01a22a9b-c195-7e42-9998-adb9b2a74c4e
+2026-11-30T03:59:46.929796Z [info     ] Updating RenderedTaskInstanceFields [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a22a9b-dae7-76ab-b538-58c6261bf07e field_count=3 loc=task_instances.py:1375 ti_id=01a22a9b-c195-7e42-9998-adb9b2a74c4e
+2026-11-30T03:59:46.939862Z [info     ] ::endgroup::                   [task] loc=task_runner.py:2400
+Loading 5 files
+[2026-11-30T03:59:46] Load: writing raw tables into /workspaces/lab12-pipeline-automation/warehouse/retail.duckdb
+[2026-11-30T03:59:47]   raw.customers    20 rows
+[2026-11-30T03:59:47]   raw.products     10 rows
+[2026-11-30T03:59:47]   raw.sales       291 rows
+2026-11-30T03:59:47.085484Z [info     ] Done. Returned value was: {'customers': 20, 'products': 10, 'sales': 291} [airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator] loc=python.py:233
+2026-11-30T03:59:47.085772Z [info     ] ::group::Post Execute          [task] loc=task_runner.py:1674
+2026-11-30T03:59:47.085956Z [info     ] Pushing xcom                   [task] loc=task_runner.py:2448 ti=RuntimeTaskInstance(id=UUID('01a22a9b-c195-7e42-9998-adb9b2a74c4e'), task_id='extract_load', dag_id='retail_pipeline', run_id='manual__2026-11-30T03:59:40.373069+00:00', try_number=1, dag_version_id=UUID('01a22a95-5cec-7dda-86ad-49798fb8a79a'), map_index=-1, region_id=UUID('00000000-0000-0000-0000-000000000000'), region_index=-1, hostname='codespaces-82d41a', context_carrier=None, queue='default', task=<Task(_PythonDecoratedOperator): extract_load>, max_tries=1, start_date=datetime.datetime(2026, 11, 30, 3, 59, 46, 866853, tzinfo=datetime.timezone.utc), end_date=None, state=<TaskInstanceState.RUNNING: 'running'>, is_mapped=False, rendered_map_index=None, sentry_integration='')
+2026-11-30T03:59:47.150016Z [info     ] Task instance state updated    [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a22a9b-dbc5-7d53-b309-4b04d93ed6dd loc=task_instances.py:722 new_state=success rows_affected=1 ti_id=01a22a9b-c195-7e42-9998-adb9b2a74c4e
+2026-11-30T03:59:47.155345Z [info     ] ::endgroup::                   [task] loc=task_runner.py:2547
+2026-11-30T03:59:47.160123Z [info     ] [DAG TEST] end task task_id=extract_load map_index=-1 [airflow.sdk.definitions.dag] loc=dag.py:1613
+2026-11-30T03:59:47.168053Z [info     ] [DAG TEST] starting task_id=dbt_run map_index=-1 [airflow.sdk.definitions.dag] loc=dag.py:1540
+2026-11-30T03:59:47.168226Z [info     ] [DAG TEST] running task <TaskInstance: retail_pipeline.dbt_run manual__2026-11-30T03:59:40.373069+00:00 [TaskInstanceState.SCHEDULED] ti_id=01a22a9b-c192-79c7-be77-dc74237964fb> [airflow.sdk.definitions.dag] loc=dag.py:1543
+2026-11-30T03:59:47.180381Z [info     ] Task started                   [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a22a9b-dbe3-78de-a16c-80d90b89dce0 hostname=codespaces-82d41a loc=task_instances.py:270 previous_state=queued ti_id=01a22a9b-c192-79c7-be77-dc74237964fb
+2026-11-30T03:59:47.181697Z [info     ] Task instance state updated    [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a22a9b-dbe3-78de-a16c-80d90b89dce0 loc=task_instances.py:307 rows_affected=1 ti_id=01a22a9b-c192-79c7-be77-dc74237964fb
+2026-11-30T03:59:47.204375Z [info     ] Updating RenderedTaskInstanceFields [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a22a9b-dbfd-7a9c-a74d-f91d98d31b40 field_count=3 loc=task_instances.py:1375 ti_id=01a22a9b-c192-79c7-be77-dc74237964fb
+2026-11-30T03:59:47.211134Z [info     ] ::endgroup::                   [task] loc=task_runner.py:2400
+2026-11-30T03:59:47.211930Z [info     ] Tmp dir root location: /tmp    [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:78
+2026-11-30T03:59:47.212065Z [info     ] Running command: ['/usr/bin/bash', '-c', 'dbt run --profiles-dir . --no-use-colors'] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:80
+2026-11-30T03:59:47.212712Z [info     ] Output:                        [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:92
+2026-11-30T03:59:49.403955Z [info     ] 03:59:49  Running with dbt=1.12.7 [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:49.824557Z [info     ] 03:59:49  Registered adapter: duckdb=1.11.1 [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:50.734102Z [info     ] 03:59:50  Found 8 models, 18 data tests, 3 sources, 513 macros [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:50.738226Z [info     ] 03:59:50                       [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:50.738798Z [info     ] 03:59:50  Concurrency: 1 threads (target='dev') [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:50.739298Z [info     ] 03:59:50                       [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:50.920051Z [info     ] 03:59:50  1 of 8 START sql view model staging.stg_customers .............................. [RUN] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:51.041705Z [info     ] 03:59:51  1 of 8 OK created sql view model staging.stg_customers ......................... [OK in 0.12s] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:51.043891Z [info     ] 03:59:51  2 of 8 START sql view model staging.stg_products ............................... [RUN] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:51.077513Z [info     ] 03:59:51  2 of 8 OK created sql view model staging.stg_products .......................... [OK in 0.03s] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:51.079636Z [info     ] 03:59:51  3 of 8 START sql view model staging.stg_sales .................................. [RUN] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:51.113566Z [info     ] 03:59:51  3 of 8 OK created sql view model staging.stg_sales ............................. [OK in 0.03s] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:51.115668Z [info     ] 03:59:51  4 of 8 START sql table model dw.dim_customer ................................... [RUN] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:51.226817Z [info     ] 03:59:51  4 of 8 OK created sql table model dw.dim_customer .............................. [OK in 0.11s] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:51.228909Z [info     ] 03:59:51  5 of 8 START sql table model dw.dim_product .................................... [RUN] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:51.267925Z [info     ] 03:59:51  5 of 8 OK created sql table model dw.dim_product ............................... [OK in 0.04s] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:51.270094Z [info     ] 03:59:51  6 of 8 START sql table model dw.dim_date ....................................... [RUN] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:51.315703Z [info     ] 03:59:51  6 of 8 OK created sql table model dw.dim_date .................................. [OK in 0.04s] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:51.317525Z [info     ] 03:59:51  7 of 8 START sql table model dw.fact_sales ..................................... [RUN] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:51.357906Z [info     ] 03:59:51  7 of 8 OK created sql table model dw.fact_sales ................................ [OK in 0.04s] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:51.360349Z [info     ] 03:59:51  8 of 8 START sql table model dw.mart_monthly_revenue ........................... [RUN] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:51.402230Z [info     ] 03:59:51  8 of 8 OK created sql table model dw.mart_monthly_revenue ...................... [OK in 0.04s] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:51.409959Z [info     ] 03:59:51                       [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:51.410456Z [info     ] 03:59:51  Finished running 5 table models, 3 view models in 0 hours 0 minutes and 0.67 seconds (0.67s). [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:51.476601Z [info     ] 03:59:51                       [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:51.477155Z [info     ] 03:59:51  Completed successfully [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:51.477703Z [info     ] 03:59:51                       [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:51.478258Z [info     ] 03:59:51  Done. PASS=8 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=8 [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:53.034659Z [info     ] Command exited with return code 0 [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:115
+2026-11-30T03:59:53.035003Z [info     ] ::group::Post Execute          [task] loc=task_runner.py:1674
+2026-11-30T03:59:53.035218Z [info     ] Pushing xcom                   [task] loc=task_runner.py:2448 ti=RuntimeTaskInstance(id=UUID('01a22a9b-c192-79c7-be77-dc74237964fb'), task_id='dbt_run', dag_id='retail_pipeline', run_id='manual__2026-11-30T03:59:40.373069+00:00', try_number=1, dag_version_id=UUID('01a22a95-5cec-7dda-86ad-49798fb8a79a'), map_index=-1, region_id=UUID('00000000-0000-0000-0000-000000000000'), region_index=-1, hostname='codespaces-82d41a', context_carrier=None, queue='default', task=<Task(BashOperator): dbt_run>, max_tries=1, start_date=datetime.datetime(2026, 11, 30, 3, 59, 47, 170708, tzinfo=datetime.timezone.utc), end_date=None, state=<TaskInstanceState.RUNNING: 'running'>, is_mapped=False, rendered_map_index=None, sentry_integration='')
+2026-11-30T03:59:53.065231Z [info     ] Task instance state updated    [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a22a9b-f2e0-750b-a566-af19da5d823e loc=task_instances.py:722 new_state=success rows_affected=1 ti_id=01a22a9b-c192-79c7-be77-dc74237964fb
+2026-11-30T03:59:53.070692Z [info     ] ::endgroup::                   [task] loc=task_runner.py:2547
+2026-11-30T03:59:53.076886Z [info     ] [DAG TEST] end task task_id=dbt_run map_index=-1 [airflow.sdk.definitions.dag] loc=dag.py:1613
+2026-11-30T03:59:53.084698Z [info     ] [DAG TEST] starting task_id=dbt_test map_index=-1 [airflow.sdk.definitions.dag] loc=dag.py:1540
+2026-11-30T03:59:53.084883Z [info     ] [DAG TEST] running task <TaskInstance: retail_pipeline.dbt_test manual__2026-11-30T03:59:40.373069+00:00 [TaskInstanceState.SCHEDULED] ti_id=01a22a9b-c193-781c-a2e8-e5aabfbfe0cc> [airflow.sdk.definitions.dag] loc=dag.py:1543
+2026-11-30T03:59:53.101886Z [info     ] Task started                   [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a22a9b-f302-7bf6-90ad-7090a50778d5 hostname=codespaces-82d41a loc=task_instances.py:270 previous_state=queued ti_id=01a22a9b-c193-781c-a2e8-e5aabfbfe0cc
+2026-11-30T03:59:53.103231Z [info     ] Task instance state updated    [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a22a9b-f302-7bf6-90ad-7090a50778d5 loc=task_instances.py:307 rows_affected=1 ti_id=01a22a9b-c193-781c-a2e8-e5aabfbfe0cc
+2026-11-30T03:59:53.127006Z [info     ] Updating RenderedTaskInstanceFields [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a22a9b-f31d-70b5-b9df-222f6a9d1a3f field_count=3 loc=task_instances.py:1375 ti_id=01a22a9b-c193-781c-a2e8-e5aabfbfe0cc
+2026-11-30T03:59:53.134091Z [info     ] ::endgroup::                   [task] loc=task_runner.py:2400
+2026-11-30T03:59:53.134809Z [info     ] Tmp dir root location: /tmp    [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:78
+2026-11-30T03:59:53.134933Z [info     ] Running command: ['/usr/bin/bash', '-c', 'dbt test --profiles-dir . --no-use-colors'] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:80
+2026-11-30T03:59:53.135508Z [info     ] Output:                        [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:92
+2026-11-30T03:59:55.464255Z [info     ] 03:59:55  Running with dbt=1.12.7 [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:55.896430Z [info     ] 03:59:55  Registered adapter: duckdb=1.11.1 [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:56.591488Z [info     ] 03:59:56  Found 8 models, 18 data tests, 3 sources, 513 macros [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:56.595010Z [info     ] 03:59:56                       [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:56.595509Z [info     ] 03:59:56  Concurrency: 1 threads (target='dev') [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:56.596008Z [info     ] 03:59:56                       [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:56.786002Z [info     ] 03:59:56  1 of 18 START test assert_fact_amount_is_positive .............................. [RUN] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:56.844227Z [info     ] 03:59:56  1 of 18 PASS assert_fact_amount_is_positive .................................... [PASS in 0.06s] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:56.846358Z [info     ] 03:59:56  2 of 18 START test not_null_dim_customer_customer_id ........................... [RUN] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:56.873599Z [info     ] 03:59:56  2 of 18 PASS not_null_dim_customer_customer_id ................................. [PASS in 0.03s] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:56.875476Z [info     ] 03:59:56  3 of 18 START test not_null_dim_date_date_key .................................. [RUN] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:56.894430Z [info     ] 03:59:56  3 of 18 PASS not_null_dim_date_date_key ........................................ [PASS in 0.02s] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:56.896336Z [info     ] 03:59:56  4 of 18 START test not_null_dim_product_product_id ............................. [RUN] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:56.915327Z [info     ] 03:59:56  4 of 18 PASS not_null_dim_product_product_id ................................... [PASS in 0.02s] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:56.917222Z [info     ] 03:59:56  5 of 18 START test not_null_fact_sales_customer_id ............................. [RUN] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:56.937593Z [info     ] 03:59:56  5 of 18 PASS not_null_fact_sales_customer_id ................................... [PASS in 0.02s] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:56.939486Z [info     ] 03:59:56  6 of 18 START test not_null_fact_sales_date_key ................................ [RUN] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:56.959061Z [info     ] 03:59:56  6 of 18 PASS not_null_fact_sales_date_key ...................................... [PASS in 0.02s] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:56.961002Z [info     ] 03:59:56  7 of 18 START test not_null_fact_sales_order_id ................................ [RUN] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:56.984610Z [info     ] 03:59:56  7 of 18 PASS not_null_fact_sales_order_id ...................................... [PASS in 0.02s] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:56.986102Z [info     ] 03:59:56  8 of 18 START test not_null_fact_sales_product_id .............................. [RUN] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:57.015702Z [info     ] 03:59:57  8 of 18 PASS not_null_fact_sales_product_id .................................... [PASS in 0.03s] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:57.019365Z [info     ] 03:59:57  9 of 18 START test not_null_stg_sales_order_date ............................... [RUN] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:57.044396Z [info     ] 03:59:57  9 of 18 WARN 1 not_null_stg_sales_order_date ................................... [WARN 1 in 0.03s] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:57.046394Z [info     ] 03:59:57  10 of 18 START test not_null_stg_sales_order_id ................................ [RUN] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:57.067161Z [info     ] 03:59:57  10 of 18 PASS not_null_stg_sales_order_id ...................................... [PASS in 0.02s] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:57.069239Z [info     ] 03:59:57  11 of 18 START test relationships_fact_sales_customer_id__customer_id__ref_dim_customer_  [RUN] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:57.102425Z [info     ] 03:59:57  11 of 18 FAIL 1 relationships_fact_sales_customer_id__customer_id__ref_dim_customer_  [FAIL 1 in 0.03s] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:57.104340Z [info     ] 03:59:57  12 of 18 START test relationships_fact_sales_date_key__date_key__ref_dim_date_ . [RUN] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:57.141472Z [info     ] 03:59:57  12 of 18 PASS relationships_fact_sales_date_key__date_key__ref_dim_date_ ....... [PASS in 0.04s] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:57.143422Z [info     ] 03:59:57  13 of 18 START test relationships_fact_sales_product_id__product_id__ref_dim_product_  [RUN] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:57.173429Z [info     ] 03:59:57  13 of 18 PASS relationships_fact_sales_product_id__product_id__ref_dim_product_  [PASS in 0.03s] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:57.175245Z [info     ] 03:59:57  14 of 18 START test unique_dim_customer_customer_id ............................ [RUN] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:57.198341Z [info     ] 03:59:57  14 of 18 PASS unique_dim_customer_customer_id .................................. [PASS in 0.02s] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:57.200223Z [info     ] 03:59:57  15 of 18 START test unique_dim_date_date_key ................................... [RUN] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:57.219766Z [info     ] 03:59:57  15 of 18 PASS unique_dim_date_date_key ......................................... [PASS in 0.02s] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:57.221695Z [info     ] 03:59:57  16 of 18 START test unique_dim_product_product_id .............................. [RUN] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:57.246060Z [info     ] 03:59:57  16 of 18 PASS unique_dim_product_product_id .................................... [PASS in 0.02s] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:57.247909Z [info     ] 03:59:57  17 of 18 START test unique_fact_sales_order_id ................................. [RUN] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:57.267447Z [info     ] 03:59:57  17 of 18 PASS unique_fact_sales_order_id ....................................... [PASS in 0.02s] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:57.269487Z [info     ] 03:59:57  18 of 18 START test unique_stg_sales_order_id .................................. [RUN] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:57.296969Z [info     ] 03:59:57  18 of 18 PASS unique_stg_sales_order_id ........................................ [PASS in 0.03s] [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:57.305060Z [info     ] 03:59:57                       [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:57.305572Z [info     ] 03:59:57  Finished running 18 data tests in 0 hours 0 minutes and 0.71 seconds (0.71s). [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:57.369994Z [info     ] 03:59:57                       [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:57.370556Z [info     ] 03:59:57  Completed with 1 error, 0 partial successes, and 1 warning: [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:57.371114Z [info     ] 03:59:57                       [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:57.371792Z [info     ] 03:59:57  [ERROR]: in test relationships_fact_sales_customer_id__customer_id__ref_dim_customer_ (models/marts/schema.yml) [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:57.372451Z [info     ] 03:59:57    Got 1 result, configured to fail if != 0 [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:57.372980Z [info     ] 03:59:57                       [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:57.373581Z [info     ] 03:59:57    compiled code at target/compiled/retail/models/marts/schema.yml/relationships_fact_sales_5cc5c751e5d75639dcaa7404558a120e.sql [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:57.374080Z [info     ] 03:59:57                       [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:57.374728Z [info     ] 03:59:57  [WARNING]: in test not_null_stg_sales_order_date (models/staging/schema.yml) [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:57.375296Z [info     ] 03:59:57  [WARNING]: Got 1 result, configured to warn if != 0 [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:57.375805Z [info     ] 03:59:57                       [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:57.376376Z [info     ] 03:59:57    compiled code at target/compiled/retail/models/staging/schema.yml/not_null_stg_sales_order_date.sql [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:57.376912Z [info     ] 03:59:57                       [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:57.377467Z [info     ] 03:59:57  Done. PASS=16 WARN=1 ERROR=1 SKIP=0 NO-OP=0 REUSED=0 TOTAL=18 [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:106
+2026-11-30T03:59:58.754996Z [info     ] Command exited with return code 1 [airflow.task.hooks.airflow.providers.standard.hooks.subprocess.SubprocessHook] loc=subprocess.py:115
+2026-11-30T03:59:58.756386Z [error    ] Task failed with exception     [task] loc=task_runner.py:1745
+Traceback (most recent call last):
+  File "/home/vscode/.venvs/airflow/lib/python3.12/site-packages/airflow/sdk/execution_time/task_runner.py", line 1673, in _run_task_and_map_outcome
+    result = _execute_task(context=context, ti=ti, log=log)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vscode/.venvs/airflow/lib/python3.12/site-packages/airflow/sdk/execution_time/tracing.py", line 57, in wrapper
+    return f(*inner_args, **inner_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vscode/.venvs/airflow/lib/python3.12/site-packages/airflow/sdk/execution_time/task_runner.py", line 2402, in _execute_task
+    result = _run_execute_callable(context, execute, task)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vscode/.venvs/airflow/lib/python3.12/site-packages/airflow/sdk/execution_time/tracing.py", line 57, in wrapper
+    return f(*inner_args, **inner_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vscode/.venvs/airflow/lib/python3.12/site-packages/airflow/sdk/execution_time/task_runner.py", line 2360, in _run_execute_callable
+    result = ctx.run(execute, context=context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vscode/.venvs/airflow/lib/python3.12/site-packages/airflow/sdk/bases/operator.py", line 467, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vscode/.venvs/airflow/lib/python3.12/site-packages/airflow/providers/standard/operators/bash.py", line 225, in execute
+    raise AirflowException(
+airflow.sdk.exceptions.AirflowException: Bash command failed. The command returned a non-zero exit code 1.
+2026-11-30T03:59:58.765162Z [info     ] ::group::Post Execute          [task] loc=task_runner.py:1746
+2026-11-30T03:59:58.774331Z [info     ] ::endgroup::                   [task] loc=task_runner.py:2547
+2026-11-30T03:59:58.809711Z [info     ] Task instance state updated    [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a22a9c-0938-7b5e-918d-4a232337e782 loc=task_instances.py:722 new_state=failed rows_affected=1 ti_id=01a22a9b-c193-781c-a2e8-e5aabfbfe0cc
+2026-11-30T03:59:58.828175Z [info     ] [DAG TEST] end task task_id=dbt_test map_index=-1 [airflow.sdk.definitions.dag] loc=dag.py:1613
+2026-11-30T03:59:58.852763Z [info     ] Marking run <DagRun retail_pipeline @ 2026-11-30 03:59:39.616890+00:00: manual__2026-11-30T03:59:40.373069+00:00, state:running, queued_at: None. run_type: manual> failed [airflow.models.dagrun.DagRun] loc=dagrun.py:1350
+2026-11-30T03:59:58.854883Z [info     ] DagRun Finished: dag_id=retail_pipeline, logical_date=2026-11-30 03:59:39.616890+00:00, run_id=manual__2026-11-30T03:59:40.373069+00:00, run_start_date=2026-11-30 03:59:40.417588+00:00, run_end_date=2026-11-30 03:59:58.852965+00:00, run_duration=18.435377, state=failed, run_type=manual, data_interval_start=2026-11-30 03:59:39.616890+00:00, data_interval_end=2026-11-30 03:59:39.616890+00:00, [airflow.models.dagrun.DagRun] loc=dagrun.py:1449
+DagRun failed
+make: *** [Makefile:41: run-dag] Error 1
+
+EXIT_CODE=2

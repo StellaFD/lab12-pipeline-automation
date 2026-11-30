@@ -1,0 +1,10 @@
+UTC 2026-11-30T03:57:51.744899+00:00
+$ make el
+/home/vscode/.venvs/airflow/bin/python scripts/extract_load.py
+[2026-11-30T03:57:51] Load: writing raw tables into /workspaces/lab12-pipeline-automation/warehouse/retail.duckdb
+[2026-11-30T03:57:52]   raw.customers    20 rows
+[2026-11-30T03:57:52]   raw.products     10 rows
+[2026-11-30T03:57:52]   raw.sales       244 rows
+[2026-11-30T03:57:52] Done.
+
+EXIT_CODE=0

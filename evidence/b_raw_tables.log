@@ -1,0 +1,23 @@
+UTC 2026-11-30T03:57:52.243107+00:00
+$ make tables
+/home/vscode/.venvs/airflow/bin/python scripts/query.py
+┌──────────────┬──────────────────────┬────────────┐
+│ table_schema │      table_name      │ table_type │
+│   varchar    │       varchar        │  varchar   │
+├──────────────┼──────────────────────┼────────────┤
+│ dw           │ dim_customer         │ BASE TABLE │
+│ dw           │ dim_date             │ BASE TABLE │
+│ dw           │ dim_product          │ BASE TABLE │
+│ dw           │ fact_sales           │ BASE TABLE │
+│ dw           │ mart_monthly_revenue │ BASE TABLE │
+│ raw          │ customers            │ BASE TABLE │
+│ raw          │ products             │ BASE TABLE │
+│ raw          │ sales                │ BASE TABLE │
+│ staging      │ stg_customers        │ VIEW       │
+│ staging      │ stg_products         │ VIEW       │
+│ staging      │ stg_sales            │ VIEW       │
+└──────────────┴──────────────────────┴────────────┘
+  11 rows                                3 columns
+
+
+EXIT_CODE=0

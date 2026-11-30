@@ -1,0 +1,58 @@
+UTC 2026-11-30T03:58:00.841041+00:00
+$ make test
+cd dbt && dbt test --profiles-dir .
+[0m03:58:03  Running with dbt=1.12.7
+[0m03:58:03  Registered adapter: duckdb=1.11.1
+[0m03:58:04  Found 8 models, 18 data tests, 3 sources, 513 macros
+[0m03:58:04  
+[0m03:58:04  Concurrency: 1 threads (target='dev')
+[0m03:58:04  
+[0m03:58:04  1 of 18 START test assert_fact_amount_is_positive .............................. [RUN]
+[0m03:58:04  1 of 18 PASS assert_fact_amount_is_positive .................................... [[32mPASS[0m in 0.08s]
+[0m03:58:04  2 of 18 START test not_null_dim_customer_customer_id ........................... [RUN]
+[0m03:58:04  2 of 18 PASS not_null_dim_customer_customer_id ................................. [[32mPASS[0m in 0.03s]
+[0m03:58:04  3 of 18 START test not_null_dim_date_date_key .................................. [RUN]
+[0m03:58:04  3 of 18 PASS not_null_dim_date_date_key ........................................ [[32mPASS[0m in 0.02s]
+[0m03:58:04  4 of 18 START test not_null_dim_product_product_id ............................. [RUN]
+[0m03:58:04  4 of 18 PASS not_null_dim_product_product_id ................................... [[32mPASS[0m in 0.02s]
+[0m03:58:04  5 of 18 START test not_null_fact_sales_customer_id ............................. [RUN]
+[0m03:58:04  5 of 18 PASS not_null_fact_sales_customer_id ................................... [[32mPASS[0m in 0.02s]
+[0m03:58:04  6 of 18 START test not_null_fact_sales_date_key ................................ [RUN]
+[0m03:58:04  6 of 18 PASS not_null_fact_sales_date_key ...................................... [[32mPASS[0m in 0.02s]
+[0m03:58:04  7 of 18 START test not_null_fact_sales_order_id ................................ [RUN]
+[0m03:58:04  7 of 18 PASS not_null_fact_sales_order_id ...................................... [[32mPASS[0m in 0.02s]
+[0m03:58:04  8 of 18 START test not_null_fact_sales_product_id .............................. [RUN]
+[0m03:58:04  8 of 18 PASS not_null_fact_sales_product_id .................................... [[32mPASS[0m in 0.02s]
+[0m03:58:04  9 of 18 START test not_null_stg_sales_order_date ............................... [RUN]
+[0m03:58:04  9 of 18 WARN 1 not_null_stg_sales_order_date ................................... [[33mWARN 1[0m in 0.04s]
+[0m03:58:04  10 of 18 START test not_null_stg_sales_order_id ................................ [RUN]
+[0m03:58:04  10 of 18 PASS not_null_stg_sales_order_id ...................................... [[32mPASS[0m in 0.03s]
+[0m03:58:04  11 of 18 START test relationships_fact_sales_customer_id__customer_id__ref_dim_customer_  [RUN]
+[0m03:58:04  11 of 18 PASS relationships_fact_sales_customer_id__customer_id__ref_dim_customer_  [[32mPASS[0m in 0.03s]
+[0m03:58:04  12 of 18 START test relationships_fact_sales_date_key__date_key__ref_dim_date_ . [RUN]
+[0m03:58:04  12 of 18 PASS relationships_fact_sales_date_key__date_key__ref_dim_date_ ....... [[32mPASS[0m in 0.04s]
+[0m03:58:04  13 of 18 START test relationships_fact_sales_product_id__product_id__ref_dim_product_  [RUN]
+[0m03:58:04  13 of 18 PASS relationships_fact_sales_product_id__product_id__ref_dim_product_  [[32mPASS[0m in 0.04s]
+[0m03:58:04  14 of 18 START test unique_dim_customer_customer_id ............................ [RUN]
+[0m03:58:04  14 of 18 PASS unique_dim_customer_customer_id .................................. [[32mPASS[0m in 0.03s]
+[0m03:58:04  15 of 18 START test unique_dim_date_date_key ................................... [RUN]
+[0m03:58:05  15 of 18 PASS unique_dim_date_date_key ......................................... [[32mPASS[0m in 0.03s]
+[0m03:58:05  16 of 18 START test unique_dim_product_product_id .............................. [RUN]
+[0m03:58:05  16 of 18 PASS unique_dim_product_product_id .................................... [[32mPASS[0m in 0.02s]
+[0m03:58:05  17 of 18 START test unique_fact_sales_order_id ................................. [RUN]
+[0m03:58:05  17 of 18 PASS unique_fact_sales_order_id ....................................... [[32mPASS[0m in 0.02s]
+[0m03:58:05  18 of 18 START test unique_stg_sales_order_id .................................. [RUN]
+[0m03:58:05  18 of 18 PASS unique_stg_sales_order_id ........................................ [[32mPASS[0m in 0.02s]
+[0m03:58:05  
+[0m03:58:05  Finished running 18 data tests in 0 hours 0 minutes and 0.72 seconds (0.72s).
+[0m03:58:05  
+[0m03:58:05  [33mCompleted with 1 warning:[0m
+[0m03:58:05  
+[0m03:58:05  [[33mWARNING[0m]: in test not_null_stg_sales_order_date (models/staging/schema.yml)
+[0m03:58:05  [[33mWARNING[0m]: Got 1 result, configured to warn if != 0
+[0m03:58:05  
+[0m03:58:05    compiled code at target/compiled/retail/models/staging/schema.yml/not_null_stg_sales_order_date.sql
+[0m03:58:05  
+[0m03:58:05  Done. PASS=17 WARN=1 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=18
+
+EXIT_CODE=0
